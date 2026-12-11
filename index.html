@@ -29,23 +29,31 @@
           <span class="art-band"></span>
           <span class="art-dots"></span>
           <span class="art-orbit"></span>
+          <span class="art-flash"></span>
           <span class="art-burst"></span>
           <span class="art-scrap"></span>
         </div>
         <div class="marquee-copy">
-          <h1 class="wordmark"><span class="name name-first"><span>Krish</span></span> <span class="name name-last"><span>Patel</span></span></h1>
+          <h1 class="wordmark" aria-label="Krish Patel">
+            <span class="name name-first" aria-hidden="true">
+              <span class="letter">K</span><span class="letter letter-condensed">R</span><span class="letter letter-serif">i</span><span class="letter">S</span><span class="letter">H</span>
+            </span>
+            <span class="name name-last" aria-hidden="true">
+              <span class="letter">P</span><span class="letter letter-serif">a</span><span class="letter">T</span><span class="letter letter-condensed">E</span><span class="letter">L</span>
+            </span>
+          </h1>
           <p class="hero-role">Software engineer <span aria-hidden="true">/</span> Purdue CS</p>
-          <p class="hero-description">I build software for spacecraft operations, language models, and the systems underneath them.</p>
+          <p class="hero-description">My work spans spacecraft ground software, language models, and the systems underneath them.</p>
         </div>
       </div>
 
       <nav class="commands" aria-label="Portfolio sections">
         <h2 class="menu-label">Select a section</h2>
         <ul class="command-list">
-          <li><a data-command href="#profile"><span>Profile</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
-          <li><a data-command href="#projects"><span>Projects</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
-          <li><a data-command href="#experience"><span>Experience</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
-          <li><a data-command href="#contact"><span>Contact</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
+          <li><a data-command href="#profile"><span>Profile</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
+          <li><a data-command href="#projects"><span>Projects</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
+          <li><a data-command href="#experience"><span>Experience</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
+          <li><a data-command href="#contact"><span>Contact</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
         </ul>
         <p class="command-hint" id="command-hint" hidden><kbd>↑</kbd> <kbd>↓</kbd> Browse <span aria-hidden="true">/</span> <kbd>Enter</kbd> Open</p>
       </nav>
@@ -104,8 +112,8 @@
         <h2 id="experience-title" class="section-title">Experience</h2>
         <ol class="experience-list">
           <li>
-            <p class="experience-date">Aug 2026–Present</p>
-            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Software Engineering Contractor</p><p>Built Rust APIs that tell operators which environment a ground service is running in. Improved startup ordering so dependent services wait for readiness.</p></div>
+            <p class="experience-date">2026</p>
+            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Software Engineering Contractor</p><p>Built Rust APIs that helped operators identify which environment a ground service was running in. Improved startup ordering so dependent services wait for readiness.</p></div>
           </li>
           <li>
             <p class="experience-date">May–Aug 2026</p>
