@@ -1,66 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Code Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110f10">
+  <meta name="description" content="Krish Patel, a Purdue computer science student and software engineer working on spacecraft ground systems, language models, and backend infrastructure.">
+  <meta property="og:title" content="Krish Patel — Software Engineer">
+  <meta property="og:description" content="Spacecraft ground software, language models, and systems programming.">
+  <meta property="og:url" content="https://krishmay05.github.io/">
+  <meta property="og:type" content="website">
+  <title>Krish Patel — Software Engineer</title>
+  <link rel="canonical" href="https://krishmay05.github.io/">
+  <link rel="stylesheet" href="portfolio/site.css">
+  <script src="portfolio/commands.js" defer></script>
 </head>
-<body>
-  <header>
-    <div class="container">
-      <h1> Krish Patel's Website <br> ____________ <br> ______
-      </h1>
-    </div>
+<body id="top">
+  <a class="skip-link" href="#profile">Skip to profile</a>
+  <header class="masthead">
+    <a class="monogram" href="#top" aria-label="Krish Patel home"><span>KP</span></a>
+    <span class="masthead-title">Krish Patel <span>/</span> Portfolio</span>
+    <a class="masthead-link" href="https://github.com/KrishMay05">GitHub <span aria-hidden="true">↗</span></a>
   </header>
-  
-  <main>
-    <div class="container">
-      <div id="bio">
-        <img src="me.jpg" id="programPic" alt="hello" width="200" height="200" style="vertical-align:middle;margin:10px 10px;float:left;">
-        <br>
-        <br>
-        Hello, my name is Krish Patel and thank you for visiting my website. <br> <br>As of 2024 I am a rising Sophmore attending Purdue University studying Computer Science and Artificial Intelligence.
-        I wanted to create this website to showcase my current and future CS sideprojects serving as a code portfolio of sorts.<br><br>  - Thank you, Krish Patel.<br><br><br><br>
-      </div>
-      <br>
-      <div id="projects">
 
+  <main>
+    <div class="opening">
+      <div class="marquee">
+        <div class="artwork" aria-hidden="true">
+          <span class="art-band"></span>
+          <span class="art-dots"></span>
+          <span class="art-orbit"></span>
+          <span class="art-burst"></span>
+          <span class="art-scrap"></span>
+        </div>
+        <div class="marquee-copy">
+          <h1 class="wordmark"><span class="name name-first"><span>Krish</span></span> <span class="name name-last"><span>Patel</span></span></h1>
+          <p class="hero-role">Software engineer <span aria-hidden="true">/</span> Purdue CS</p>
+          <p class="hero-description">I build software for spacecraft operations, language models, and the systems underneath them.</p>
+        </div>
       </div>
+
+      <nav class="commands" aria-label="Portfolio sections">
+        <h2 class="menu-label">Select a section</h2>
+        <ul class="command-list">
+          <li><a data-command href="#profile"><span>Profile</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
+          <li><a data-command href="#projects"><span>Projects</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
+          <li><a data-command href="#experience"><span>Experience</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
+          <li><a data-command href="#contact"><span>Contact</span><span class="command-icon" aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p class="command-hint" id="command-hint" hidden><kbd>↑</kbd> <kbd>↓</kbd> Browse <span aria-hidden="true">/</span> <kbd>Enter</kbd> Open</p>
+      </nav>
     </div>
+
+    <section class="section profile" id="profile" aria-labelledby="profile-title">
+      <div class="section-inner profile-layout">
+        <div>
+          <h2 id="profile-title" class="section-title">Profile</h2>
+          <p class="section-lead">I like building tools that make complicated systems easier to work with.</p>
+          <p>I study computer science and economics at Purdue. At Apex, I worked on getting satellite telemetry into operators’ hands faster. At IBM, I built an AI copilot for mainframe workflows and added safeguards around the calls it could make. I’m also interested in what language models can tell us about how people interact.</p>
+        </div>
+        <dl class="profile-sheet">
+          <div><dt>Education</dt><dd>Purdue University</dd></div>
+          <div><dt>Degree</dt><dd>B.S. Computer Science<br>Minor in Economics</dd></div>
+          <div><dt>Expected graduation</dt><dd>May 2027</dd></div>
+          <div><dt>Outside of code</dt><dd>Golf and swing mechanics</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-inner">
+        <h2 id="projects-title" class="section-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project project-featured">
+            <p class="tag">NLP research</p>
+            <h3>Who has the upper hand?</h3>
+            <p>An argumentation pipeline that predicts conversational power in meeting transcripts. It checks each quoted argument against the transcript before scoring it.</p>
+            <p class="project-tools">Python / PuLP / LLM APIs</p>
+            <a class="text-link" href="https://github.com/KrishMay05/nlp_research">Research code <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project">
+            <p class="tag">Systems programming</p>
+            <h3>Systems Suite</h3>
+            <p>A compiler that emits x86-64 assembly, a POSIX shell with pipelines and job control, and a memory allocator with splitting and coalescing.</p>
+            <p class="project-tools">C / C++ / Flex / Bison</p>
+            <ul class="project-links">
+              <li><a class="text-link" href="https://github.com/KrishMay05/c_compiler_public">Compiler <span aria-hidden="true">↗</span></a></li>
+              <li><a class="text-link" href="https://github.com/KrishMay05/shell-public">Shell <span aria-hidden="true">↗</span></a></li>
+              <li><a class="text-link" href="https://github.com/KrishMay05/malloc_public">Allocator <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="project">
+            <p class="tag">Tool calling and retrieval</p>
+            <h3>Knowledge &amp; Automation Toolkit</h3>
+            <p>A tool-calling layer for everyday workflows and an Obsidian-backed retrieval pipeline that carries useful context across sessions.</p>
+            <p class="project-tools">Python / TypeScript / MCP</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-inner">
+        <h2 id="experience-title" class="section-title">Experience</h2>
+        <ol class="experience-list">
+          <li>
+            <p class="experience-date">Aug 2026–Present</p>
+            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Software Engineering Contractor</p><p>Built Rust APIs that tell operators which environment a ground service is running in. Improved startup ordering so dependent services wait for readiness.</p></div>
+          </li>
+          <li>
+            <p class="experience-date">May–Aug 2026</p>
+            <div><h3>IBM</h3><p class="experience-role">AI Software Engineering Intern</p><p>Built a z/OS copilot that turned natural-language requests into workflows and API calls. Added schema validation and bounded retries at the tool boundary.</p></div>
+          </li>
+          <li>
+            <p class="experience-date">Jan–Apr 2026</p>
+            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Ground Software Engineering Intern</p><p>Built a Rust telemetry ingestion service for three satellite protocols. The new API made mission data queryable in under a second.</p></div>
+          </li>
+          <li>
+            <p class="experience-date">Jan–Sep 2025</p>
+            <div><h3>RoomEase</h3><p class="experience-role">Co-Founder &amp; Full-Stack Engineer</p><p>Co-founded a roommate-matching platform serving 500+ users and owned backend delivery, from database design to deployment.</p></div>
+          </li>
+          <li>
+            <p class="experience-date">May–Aug 2025</p>
+            <div><h3>National Futures Association</h3><p class="experience-role">Software Engineering Intern</p><p>Cut batch service runtimes by up to 40% and migrated more than 50 database routines from Oracle to SQL Server.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-inner contact-layout">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/krish-patel-purdue/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/KrishMay05">GitHub <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
   </main>
-  <div id = "footer">
-    <br>
-    <a href="https://www.instagram.com/hershey.krish/">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1024px-Instagram_logo_2022.svg.png"
-      alt="Instagram" width="30" ;="" height="30">
-    </a>
-    <br><br><br>
-    <a href="mailto: krishrpatel@gmail.com">
-      <img src="https://freelogopng.com/images/all_img/1657906383gmail-icon-png.png"
-      alt="GMAIL" width="30" ;="" height="30">
-    </a>
-    <br><br><br>
-    <a href="https://www.linkedin.com/in/krish-patel-aba5b1289">
-      <img src="https://static-00.iconduck.com/assets.00/linkedin-icon-2048x2048-ya5g47j2.png"
-      alt="Linkden" width="30" ;="" height="30">
-    </a>
-    <br><br><br>
-    <a href="https://github.com/KrishMay05">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYNeX9Lac4S26To2qQN3FEqeFyjFMqDLdg5V0XeJo7Zg&amp;s"
-      alt="GitHub" width="30" ;="" height="30">
-    </a>
-    <br><br><br>
-    <a href="mailto: pate1929@purdue.edu">
-      <img src= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GqumeVejcdKBGY5dNwnOu1GxcfcPckceDjPM4WEEDg&s"
-      alt="GMAIL" width="30" ;="" height="30">
-    </a>
-    <br><br><br>
-    <a href="index2.html">
-      <img src= "https://www.digitalscrapbook.com/sites/default/files/styles/456_scale/public/s3fs-user-content/asset-image/user-2/node-16160/change-words-old-asset-word-art-label-light-green-aqua.png"
-      alt="Old Website" width="30" ;="" height="30">
-    </a>
-  </div>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <span>Krish Patel</span>
+    <a href="#top">Back to menu <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
