@@ -594,8 +594,8 @@ section { scroll-margin-top: 1rem; }
 @media (prefers-reduced-motion: no-preference) {
   .art-flash { transition: rotate 270ms cubic-bezier(.16, .9, .27, 1.16); }
   .opening:has(.command-list a:is(:hover, :focus-visible)) .art-flash { rotate: -6deg; }
-  .marquee-copy { animation: poster-snap 390ms cubic-bezier(.16, .9, .27, 1.16) both; }
-  .command-list li { animation: poster-snap 280ms cubic-bezier(.16, .9, .27, 1.16) both; }
+  .marquee-copy { animation: poster-snap 390ms cubic-bezier(.16, .9, .27, 1.16) backwards; }
+  .command-list li { animation: poster-snap 280ms cubic-bezier(.16, .9, .27, 1.16) backwards; }
   .command-list li:nth-child(2) { animation-delay: 40ms; }
   .command-list li:nth-child(3) { animation-delay: 75ms; }
   .command-list li:nth-child(4) { animation-delay: 110ms; }
