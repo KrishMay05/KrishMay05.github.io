@@ -16,131 +16,123 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#profile">Skip to profile</a>
-  <header class="masthead">
-    <a class="monogram" href="#top" aria-label="Krish Patel home"><span>KP</span></a>
-    <span class="masthead-title">Krish Patel <span>/</span> Portfolio</span>
-    <a class="masthead-link" href="https://github.com/KrishMay05">GitHub <span aria-hidden="true">↗</span></a>
-  </header>
+  <main class="portfolio">
+    <div class="command-scene" id="command-scene">
+      <div class="scene-paper" aria-hidden="true"></div>
+      <div class="scene-slice" aria-hidden="true"></div>
+      <img class="scene-portrait" src="portfolio/artwork/krish-golf-monochrome.webp" width="1024" height="1536"
+        alt="Grayscale illustration of Krish Patel lining up a golf shot." fetchpriority="high">
 
-  <main>
-    <div class="opening">
-      <div class="art-flash" aria-hidden="true"></div>
-      <img class="hero-portrait" src="portfolio/artwork/krish-golf.webp" width="1024" height="1536"
-        alt="Illustration of Krish Patel lining up a golf shot in a black polo and light trousers.">
-      <div class="marquee-copy">
+      <div class="scene-identity">
         <h1 class="wordmark" aria-label="Krish Patel">
-          <span class="name name-first" aria-hidden="true">
-            <span class="letter">K</span><span class="letter letter-condensed">R</span><span class="letter letter-serif">i</span><span class="letter">S</span><span class="letter">H</span>
-          </span>
-          <span class="name name-last" aria-hidden="true">
-            <span class="letter">P</span><span class="letter letter-serif">a</span><span class="letter">T</span><span class="letter letter-condensed">E</span><span class="letter">L</span>
-          </span>
+          <span aria-hidden="true">K<span>r</span>ish</span>
+          <span aria-hidden="true">Pa<span>t</span>el</span>
         </h1>
         <p class="hero-role">Software engineer <span aria-hidden="true">/</span> Purdue CS</p>
       </div>
 
       <nav class="commands" aria-label="Portfolio sections">
-        <h2 class="menu-label">Select a section</h2>
+        <h2 class="menu-label">Select a command</h2>
         <ul class="command-list">
-          <li><a data-command href="#profile"><span>Profile</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
-          <li><a data-command href="#projects"><span>Projects</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
-          <li><a data-command href="#experience"><span>Experience</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
-          <li><a data-command href="#contact"><span>Contact</span><span class="command-icon" aria-hidden="true">➤</span></a></li>
+          <li><a data-command data-preview="About me and what I work on" href="#profile" aria-label="Profile">Pr<span>o</span>file</a></li>
+          <li><a data-command data-preview="Research, systems, and tools I’ve built" href="#projects" aria-label="Projects">Pro<span>j</span>ects</a></li>
+          <li><a data-command data-preview="Engineering work and internships" href="#experience" aria-label="Experience">E<span>x</span>perience</a></li>
+          <li><a data-command data-preview="Find me on LinkedIn and GitHub" href="#contact" aria-label="Contact">Con<span>t</span>act</a></li>
         </ul>
-        <p class="command-hint" id="command-hint" hidden><kbd>↑</kbd> <kbd>↓</kbd> Browse <span aria-hidden="true">/</span> <kbd>Enter</kbd> Open</p>
+        <p class="command-preview" id="command-preview" aria-hidden="true" hidden></p>
       </nav>
-      <p class="hero-description">My work spans spacecraft ground software, language models, and the systems underneath them.</p>
+
+      <p class="command-hint" id="command-hint" hidden><kbd>↑</kbd> <kbd>↓</kbd> Select <span aria-hidden="true">/</span> <kbd>Enter</kbd> Open</p>
     </div>
 
-    <section class="section profile" id="profile" aria-labelledby="profile-title">
-      <div class="section-inner profile-layout">
-        <div>
-          <h2 id="profile-title" class="section-title">Profile</h2>
-          <p class="section-lead">I like building tools that make complicated systems easier to work with.</p>
-          <p>I study computer science and economics at Purdue. At Apex, I worked on getting satellite telemetry into operators’ hands faster. At IBM, I built an AI copilot for mainframe workflows and added safeguards around the calls it could make. I’m also interested in what language models can tell us about how people interact.</p>
+    <div class="screens" id="screens">
+      <a class="back-to-menu" id="back-to-menu" href="#top"><span aria-hidden="true">←</span> Back to menu <kbd aria-hidden="true">Esc</kbd></a>
+      <section data-screen class="section profile" id="profile" aria-labelledby="profile-title">
+        <div class="section-inner profile-layout">
+          <div>
+            <h2 id="profile-title" class="section-title" tabindex="-1">Profile</h2>
+            <p class="section-lead">I like building tools that make complicated systems easier to work with.</p>
+            <p>I study computer science and economics at Purdue. At Apex, I worked on getting satellite telemetry into operators’ hands faster. At IBM, I built an AI copilot for mainframe workflows and added safeguards around the calls it could make. I’m also interested in what language models can tell us about how people interact.</p>
+          </div>
+          <dl class="profile-sheet">
+            <div><dt>Education</dt><dd>Purdue University</dd></div>
+            <div><dt>Degree</dt><dd>B.S. Computer Science<br>Minor in Economics</dd></div>
+            <div><dt>Expected graduation</dt><dd>May 2027</dd></div>
+            <div><dt>Outside of code</dt><dd>Golf and swing mechanics</dd></div>
+          </dl>
         </div>
-        <dl class="profile-sheet">
-          <div><dt>Education</dt><dd>Purdue University</dd></div>
-          <div><dt>Degree</dt><dd>B.S. Computer Science<br>Minor in Economics</dd></div>
-          <div><dt>Expected graduation</dt><dd>May 2027</dd></div>
-          <div><dt>Outside of code</dt><dd>Golf and swing mechanics</dd></div>
-        </dl>
-      </div>
-    </section>
+      </section>
 
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-inner">
-        <h2 id="projects-title" class="section-title">Projects</h2>
-        <div class="project-grid">
-          <article class="project project-featured">
-            <p class="tag">NLP research</p>
-            <h3>Who has the upper hand?</h3>
-            <p>An argumentation pipeline that predicts conversational power in meeting transcripts. It checks each quoted argument against the transcript before scoring it.</p>
-            <p class="project-tools">Python / PuLP / LLM APIs</p>
-            <a class="text-link" href="https://github.com/KrishMay05/nlp_research">Research code <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project">
-            <p class="tag">Systems programming</p>
-            <h3>Systems Suite</h3>
-            <p>A compiler that emits x86-64 assembly, a POSIX shell with pipelines and job control, and a memory allocator with splitting and coalescing.</p>
-            <p class="project-tools">C / C++ / Flex / Bison</p>
-            <ul class="project-links">
-              <li><a class="text-link" href="https://github.com/KrishMay05/c_compiler_public">Compiler <span aria-hidden="true">↗</span></a></li>
-              <li><a class="text-link" href="https://github.com/KrishMay05/shell-public">Shell <span aria-hidden="true">↗</span></a></li>
-              <li><a class="text-link" href="https://github.com/KrishMay05/malloc_public">Allocator <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
-          <article class="project">
-            <p class="tag">Tool calling and retrieval</p>
-            <h3>Knowledge &amp; Automation Toolkit</h3>
-            <p>A tool-calling layer for everyday workflows and an Obsidian-backed retrieval pipeline that carries useful context across sessions.</p>
-            <p class="project-tools">Python / TypeScript / MCP</p>
-          </article>
+      <section data-screen class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-inner">
+          <h2 id="projects-title" class="section-title" tabindex="-1">Projects</h2>
+          <div class="project-grid">
+            <article class="project project-featured">
+              <p class="tag">NLP research</p>
+              <h3>Who has the upper hand?</h3>
+              <p>An argumentation pipeline that predicts conversational power in meeting transcripts. It checks each quoted argument against the transcript before scoring it.</p>
+              <p class="project-tools">Python / PuLP / LLM APIs</p>
+              <a class="text-link" href="https://github.com/KrishMay05/nlp_research">Research code <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project">
+              <p class="tag">Systems programming</p>
+              <h3>Systems Suite</h3>
+              <p>A compiler that emits x86-64 assembly, a POSIX shell with pipelines and job control, and a memory allocator with splitting and coalescing.</p>
+              <p class="project-tools">C / C++ / Flex / Bison</p>
+              <ul class="project-links">
+                <li><a class="text-link" href="https://github.com/KrishMay05/c_compiler_public">Compiler <span aria-hidden="true">↗</span></a></li>
+                <li><a class="text-link" href="https://github.com/KrishMay05/shell-public">Shell <span aria-hidden="true">↗</span></a></li>
+                <li><a class="text-link" href="https://github.com/KrishMay05/malloc_public">Allocator <span aria-hidden="true">↗</span></a></li>
+              </ul>
+            </article>
+            <article class="project">
+              <p class="tag">Tool calling and retrieval</p>
+              <h3>Knowledge &amp; Automation Toolkit</h3>
+              <p>A tool-calling layer for everyday workflows and an Obsidian-backed retrieval pipeline that carries useful context across sessions.</p>
+              <p class="project-tools">Python / TypeScript / MCP</p>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-inner">
-        <h2 id="experience-title" class="section-title">Experience</h2>
-        <ol class="experience-list">
-          <li>
-            <p class="experience-date">2026</p>
-            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Software Engineering Contractor</p><p>Built Rust APIs that helped operators identify which environment a ground service was running in. Improved startup ordering so dependent services wait for readiness.</p></div>
-          </li>
-          <li>
-            <p class="experience-date">May–Aug 2026</p>
-            <div><h3>IBM</h3><p class="experience-role">AI Software Engineering Intern</p><p>Built a z/OS copilot that turned natural-language requests into workflows and API calls. Added schema validation and bounded retries at the tool boundary.</p></div>
-          </li>
-          <li>
-            <p class="experience-date">Jan–Apr 2026</p>
-            <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Ground Software Engineering Intern</p><p>Built a Rust telemetry ingestion service for three satellite protocols. The new API made mission data queryable in under a second.</p></div>
-          </li>
-          <li>
-            <p class="experience-date">Jan–Sep 2025</p>
-            <div><h3>RoomEase</h3><p class="experience-role">Co-Founder &amp; Full-Stack Engineer</p><p>Co-founded a roommate-matching platform serving 500+ users and owned backend delivery, from database design to deployment.</p></div>
-          </li>
-          <li>
-            <p class="experience-date">May–Aug 2025</p>
-            <div><h3>National Futures Association</h3><p class="experience-role">Software Engineering Intern</p><p>Cut batch service runtimes by up to 40% and migrated more than 50 database routines from Oracle to SQL Server.</p></div>
-          </li>
-        </ol>
-      </div>
-    </section>
+      <section data-screen class="section experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-inner">
+          <h2 id="experience-title" class="section-title" tabindex="-1">Experience</h2>
+          <ol class="experience-list">
+            <li>
+              <p class="experience-date">2026</p>
+              <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Software Engineering Contractor</p><p>Built Rust APIs that helped operators identify which environment a ground service was running in. Improved startup ordering so dependent services wait for readiness.</p></div>
+            </li>
+            <li>
+              <p class="experience-date">May–Aug 2026</p>
+              <div><h3>IBM</h3><p class="experience-role">AI Software Engineering Intern</p><p>Built a z/OS copilot that turned natural-language requests into workflows and API calls. Added schema validation and bounded retries at the tool boundary.</p></div>
+            </li>
+            <li>
+              <p class="experience-date">Jan–Apr 2026</p>
+              <div><h3>Apex Spacecraft Manufacturing</h3><p class="experience-role">Ground Software Engineering Intern</p><p>Built a Rust telemetry ingestion service for three satellite protocols. The new API made mission data queryable in under a second.</p></div>
+            </li>
+            <li>
+              <p class="experience-date">Jan–Sep 2025</p>
+              <div><h3>RoomEase</h3><p class="experience-role">Co-Founder &amp; Full-Stack Engineer</p><p>Co-founded a roommate-matching platform serving 500+ users and owned backend delivery, from database design to deployment.</p></div>
+            </li>
+            <li>
+              <p class="experience-date">May–Aug 2025</p>
+              <div><h3>National Futures Association</h3><p class="experience-role">Software Engineering Intern</p><p>Cut batch service runtimes by up to 40% and migrated more than 50 database routines from Oracle to SQL Server.</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="section-inner contact-layout">
-        <h2 id="contact-title" class="section-title">Contact</h2>
-        <ul class="contact-links">
-          <li><a href="https://www.linkedin.com/in/krish-patel-purdue/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/KrishMay05">GitHub <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </div>
-    </section>
+      <section data-screen class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-inner contact-layout">
+          <h2 id="contact-title" class="section-title" tabindex="-1">Contact</h2>
+          <ul class="contact-links">
+            <li><a href="https://www.linkedin.com/in/krish-patel-purdue/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/KrishMay05">GitHub <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer class="footer">
-    <span>Krish Patel</span>
-    <a href="#top">Back to menu <span aria-hidden="true">↑</span></a>
-  </footer>
 </body>
 </html>
