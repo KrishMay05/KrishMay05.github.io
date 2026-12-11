@@ -89,102 +89,80 @@ section { scroll-margin-top: 1rem; }
 .masthead-link:hover { color: #ff6374; }
 
 .opening {
-  display: grid;
-  grid-template-columns: clamp(15rem, 27vw, 24rem) minmax(0, 1fr);
-  grid-template-areas: "commands marquee";
-  min-height: clamp(35rem, 81svh, 51rem);
-  isolation: isolate;
-  border-bottom: .55rem solid var(--ink);
-}
-
-.marquee {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   display: grid;
-  align-items: center;
-  grid-template-columns: minmax(0, 1fr);
-  grid-area: marquee;
-  padding: clamp(2rem, 4vw, 4rem);
-  background: var(--signal);
-}
-
-.artwork {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  overflow: hidden;
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1fr) minmax(0, 1.12fr);
+  grid-template-areas: ". commands identity" ". commands intro";
+  grid-template-rows: auto 1fr;
+  gap: clamp(1rem, 3vw, 3.5rem);
+  min-height: clamp(36rem, 87svh, 55rem);
+  padding: clamp(2.4rem, 6vw, 5.5rem) var(--gutter);
+  border-bottom: .55rem solid var(--ink);
   background:
-    repeating-conic-gradient(from 16deg at 100% 54%, transparent 0deg 5deg, #99041e 5.2deg 6deg),
-    var(--signal);
+    linear-gradient(90deg, transparent 24%, #110f1030 52%, #110f10b3 100%),
+    url("artwork/purdue-campus.webp") center / cover no-repeat,
+    var(--red);
 }
 
-.artwork span { position: absolute; }
-
-.art-band {
-  inset: 0;
-  background: var(--ink);
-  clip-path: polygon(71% 0, 100% 0, 100% 100%, 32% 100%, 57% 71%, 47% 74%, 74% 35%, 62% 38%);
-}
-
-.art-dots {
-  inset: -2% -9% -12% 45%;
-  background: radial-gradient(circle, var(--paper) 1.42px, transparent 1.85px) 0 0 / 8px 8px;
-  opacity: .65;
-  clip-path: polygon(59% 0, 100% 0, 100% 70%, 22% 100%, 0 69%, 26% 41%);
-}
-
-.art-orbit {
-  width: 66%;
-  aspect-ratio: 1;
-  top: -10%;
-  right: -17%;
-  border-radius: 50%;
-  background: repeating-radial-gradient(circle, transparent 0 29px, var(--paper) 30px 32px, transparent 33px 41px);
-  transform: rotate(-24deg) scaleY(.68);
+.opening::after {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: -17% -10% -9% 51%;
+  background:
+    radial-gradient(circle, #110f105c 1px, transparent 1.35px) 0 0 / 6px 6px,
+    repeating-conic-gradient(from -12deg at 28% 66%, var(--ink) 0deg 9deg, var(--paper) 9deg 19deg);
+  clip-path: polygon(60% 0, 100% 0, 100% 100%, 8% 100%, 33% 72%, 14% 74%, 40% 48%, 33% 46%);
+  opacity: .68;
 }
 
 .art-flash {
-  inset: 5% -4% 12% 22%;
+  position: absolute;
+  z-index: -1;
+  inset: 8% -6% 6% 37%;
+  transform-origin: 62% 50%;
   background: var(--paper);
-  clip-path: polygon(100% 0, 82% 38%, 99% 41%, 66% 58%, 88% 59%, 45% 100%, 57% 70%, 36% 74%, 60% 51%, 43% 52%, 66% 35%, 52% 37%);
+  clip-path: polygon(100% 0, 80% 36%, 100% 37%, 65% 56%, 84% 59%, 43% 100%, 58% 70%, 24% 83%, 43% 61%, 35% 59%, 64% 38%, 55% 37%, 66% 11%, 71% 22%);
 }
 
 .art-flash::after {
   content: "";
   position: absolute;
-  inset: 8% 2% 4% 5%;
+  inset: 0 0 0 5%;
   background: var(--signal);
   clip-path: inherit;
 }
 
-.art-burst {
-  width: 58%;
-  aspect-ratio: 1;
-  right: -19%;
-  bottom: -19%;
-  background: repeating-conic-gradient(from -9deg, var(--paper) 0deg 8deg, var(--ink) 8deg 15deg);
-  clip-path: polygon(39% 0, 53% 33%, 87% 5%, 77% 35%, 100% 32%, 82% 56%, 100% 77%, 71% 76%, 72% 100%, 49% 87%, 30% 100%, 31% 78%, 0 90%, 22% 55%, 3% 25%, 34% 33%);
+.hero-portrait {
+  position: absolute;
+  z-index: -1;
+  left: 44%;
+  bottom: 1%;
+  width: auto;
+  height: 96%;
+  max-width: 57%;
+  object-fit: contain;
+  object-position: bottom left;
+  pointer-events: none;
+  filter: drop-shadow(.55rem .55rem 0 var(--ink));
 }
 
-.art-scrap {
-  width: 38%;
-  height: 16%;
-  top: 1%;
-  right: -7%;
-  transform: rotate(-18deg);
-  background: repeating-conic-gradient(var(--paper) 0 25%, var(--ink) 0 50%) 0 0 / 2.4rem 2.4rem;
-  clip-path: polygon(4% 14%, 100% 0, 100% 82%, 38% 99%, 0 87%);
+.marquee-copy {
+  grid-area: identity;
+  align-self: start;
+  justify-self: end;
+  width: min(100%, 25rem);
+  min-width: 0;
 }
-
-.marquee-copy { min-width: 0; }
 
 .wordmark {
   display: grid;
   justify-items: start;
   gap: .03em;
   padding-block: .28em .27em;
-  font: clamp(4.05rem, 12vw, 13rem)/.83 var(--display);
+  font: clamp(2.6rem, 6.1vw, 6.65rem)/.83 var(--display);
   letter-spacing: -.07em;
 }
 
@@ -253,12 +231,12 @@ section { scroll-margin-top: 1rem; }
 
 .hero-role {
   display: inline-block;
-  margin-top: .7rem;
-  padding: .25rem .75rem .35rem;
+  margin-top: .55rem;
+  padding: .25rem .65rem .35rem;
   transform: rotate(-2deg);
   background: var(--paper);
   color: var(--ink);
-  font: 800 clamp(1rem, 2.2vw, 1.55rem)/1.1 var(--condensed);
+  font: 800 clamp(1rem, 1.7vw, 1.35rem)/1.1 var(--condensed);
   letter-spacing: .075em;
   text-transform: uppercase;
 }
@@ -266,33 +244,23 @@ section { scroll-margin-top: 1rem; }
 .hero-role span { color: var(--dark-red); padding-inline: .3em; }
 
 .hero-description {
+  grid-area: intro;
+  align-self: end;
+  justify-self: end;
   width: fit-content;
-  max-width: min(30rem, 90%);
-  margin-top: .85rem;
+  max-width: min(18rem, 100%);
   padding: .65rem .9rem;
   background: var(--ink);
-  font-size: clamp(.95rem, 1.5vw, 1.1rem);
+  font-size: clamp(.95rem, 1.4vw, 1.05rem);
 }
 
 .commands {
   position: relative;
-  isolation: isolate;
   z-index: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   grid-area: commands;
-  padding: 2.75rem clamp(1.15rem, 2.7vw, 2.35rem) 2.75rem var(--gutter);
-  background: radial-gradient(circle, #fff8ee31 1px, transparent 1.3px) 0 0 / 7px 7px, var(--ink);
-}
-
-.commands::before {
-  content: "";
-  position: absolute;
-  inset: 0 -1.9rem 0 0;
-  z-index: -1;
-  background: var(--ink);
-  clip-path: polygon(0 15%, 89% 10%, 100% 0, 91% 30%, 98% 28%, 90% 53%, 94% 51%, 85% 85%, 90% 83%, 82% 96%, 0 100%);
+  align-self: center;
+  justify-self: start;
+  width: min(100%, 19rem);
 }
 
 .menu-label {
@@ -307,6 +275,7 @@ section { scroll-margin-top: 1rem; }
   letter-spacing: .105em;
   text-transform: uppercase;
   transform: rotate(-7deg);
+  box-shadow: .22rem .28rem 0 .19rem var(--ink);
 }
 
 .command-list { display: grid; gap: .72rem; list-style: none; }
@@ -319,7 +288,8 @@ section { scroll-margin-top: 1rem; }
   --command-paper: var(--paper);
   --command-ink: var(--ink);
   --command-pose: rotate(var(--tilt));
-  --command-backing: translate(-.12rem, .12rem) scale(1.05, 1.13);
+  --command-backing: translate(-.12rem, .14rem) scale(1.09, 1.15);
+  --command-shadow: var(--ink);
   position: relative;
   isolation: isolate;
   display: flex;
@@ -330,7 +300,7 @@ section { scroll-margin-top: 1rem; }
   padding: .43rem .95rem .6rem .8rem;
   transform: var(--command-pose);
   color: var(--command-ink);
-  font: 800 clamp(1.74rem, 3.15vw, 3.3rem)/.95 var(--condensed);
+  font: 800 clamp(1.65rem, 3.05vw, 3.05rem)/.95 var(--condensed);
   letter-spacing: -.025em;
   text-decoration: none;
   text-transform: uppercase;
@@ -351,7 +321,7 @@ section { scroll-margin-top: 1rem; }
 }
 
 .command-list a::before {
-  background: var(--paper);
+  background: var(--command-shadow);
   transform: var(--command-backing);
   transition: transform 180ms ease-out;
 }
@@ -363,6 +333,7 @@ section { scroll-margin-top: 1rem; }
   z-index: 1;
   --command-ink: var(--paper);
   --command-paper: var(--red);
+  --command-shadow: var(--paper);
   --command-pose: var(--command-active-pose, translateX(.36rem) rotate(-7deg) scale(1.075));
   --command-backing: translate(-.35rem, .23rem) scale(1.095, 1.18);
 }
@@ -371,9 +342,13 @@ section { scroll-margin-top: 1rem; }
 .command-icon { font: 800 .57em/1 var(--body); }
 
 .command-hint {
-  margin-top: 1.25rem;
+  width: fit-content;
+  margin-top: 1.05rem;
+  padding: .25rem .5rem;
+  background: var(--ink);
   font: 800 .95rem/1.4 var(--condensed);
   letter-spacing: .045em;
+  white-space: nowrap;
 }
 
 .command-hint kbd {
@@ -556,25 +531,48 @@ section { scroll-margin-top: 1rem; }
   .project-featured > p { max-width: 65ch; }
 }
 
-@media (max-width: 680px) {
+@media (max-width: 760px) {
   .masthead { min-height: 3.45rem; gap: .65rem; }
-  .opening { grid-template-columns: 1fr; grid-template-areas: "marquee" "commands"; min-height: auto; }
-  .marquee { min-height: 23rem; padding: 2rem var(--gutter); }
-  .wordmark { font-size: clamp(3.7rem, 16.4vw, 7rem); }
-  .hero-description { max-width: min(26rem, 100%); }
-  .art-orbit { width: 69%; }
-  .art-burst { width: 72%; }
-  .art-flash { inset: 1% -12% 14% 8%; }
-  .commands { padding: 1.65rem var(--gutter) 1.8rem; }
-  .commands::before { inset: 0; clip-path: polygon(0 9%, 100% 0, 100% 82%, 0 100%); }
-  .command-list { grid-template-columns: 1fr 1fr; gap: .86rem .8rem; }
-  .command-list li:nth-child(n) { margin-inline: 0; }
+
+  .opening {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identity" "commands" "intro";
+    grid-template-rows: auto 1fr auto;
+    align-items: start;
+    gap: 1.25rem;
+    min-height: 35rem;
+    padding: 1.5rem var(--gutter) 1.8rem;
+    background-position: center, 19% center;
+  }
+
+  .opening::after { inset: -2% -20% 0 35%; }
+  .art-flash { inset: 25% -25% 4% 23%; }
+  .hero-portrait {
+    left: auto;
+    right: -1.35rem;
+    bottom: 7.3rem;
+    height: min(67%, 26rem);
+    max-width: min(78%, 26rem);
+    object-position: bottom right;
+    filter: drop-shadow(.3rem .3rem 0 var(--ink));
+  }
+
+  .marquee-copy { justify-self: start; width: min(100%, 19rem); }
+  .wordmark { font-size: clamp(2.9rem, 9vw, 4.9rem); }
+  .hero-role { max-width: 13rem; }
+  .hero-description { justify-self: start; max-width: 100%; }
+  .commands { width: min(60%, 12rem); }
+  .menu-label { margin-bottom: .8rem; }
+  .command-list { gap: .5rem; }
   .command-list a {
-    --command-active-pose: rotate(-5deg) scale(1.025);
-    min-height: 2.95rem;
+    --command-active-pose: rotate(-5deg) scale(1.035);
+    min-height: 2.8rem;
     padding-inline: .65rem;
     font-size: clamp(1.42rem, 5.5vw, 2.3rem);
   }
+}
+
+@media (max-width: 680px) {
   .profile-layout, .project-grid { grid-template-columns: 1fr; }
   .profile-sheet { margin-right: .55rem; }
   .experience-list li { grid-template-columns: 1fr; gap: .4rem; }
@@ -583,7 +581,7 @@ section { scroll-margin-top: 1rem; }
 
 @media (max-width: 350px) {
   .masthead { letter-spacing: .035em; }
-  .wordmark { font-size: 3.35rem; }
+  .wordmark { font-size: 2.65rem; }
   .command-list a { padding-inline: .55rem; }
 }
 
